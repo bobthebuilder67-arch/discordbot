@@ -1,0 +1,16 @@
+{
+  "name": "discord-video-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that pings a role when a video is posted",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js"
+  },
+  "dependencies": {
+    "axios": "^1.17.0",
+    "cheerio": "^1.2.0",
+    "discord.js": "^14.15.3",
+    "rss-parser": "^3.13.0"
+  }
+}
